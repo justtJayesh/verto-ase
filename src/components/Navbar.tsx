@@ -26,7 +26,7 @@ const Navbar = () => {
               <ShoppingCart strokeWidth={1} size={30} />
             </button>
 
-            <div className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-red-500 text-sm text-white">
+            <div className="bg-lime-200 absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full text-sm text-black">
               <span>{cartCount}</span>
             </div>
           </div>
